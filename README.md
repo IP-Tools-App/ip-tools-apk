@@ -26,6 +26,9 @@ IP Tools bundles the network utilities a sysadmin, developer, or curious power u
 * **IP & Host Converter** — convert between IPs and host names
 * **WiFi Analyzer & LAN Scanner** — inspect nearby networks and discover devices on your LAN
 * **Network statistics** — live traffic and interface stats
+* **Wake on LAN** — turn on devices on your network remotely
+* **Vendors Database** — identify a device manufacturer by its MAC address
+* **Search by IP** — find the location and provider of an IP address
 * And more...
 
 ## Use cases
@@ -40,9 +43,10 @@ IP Tools bundles the network utilities a sysadmin, developer, or curious power u
 
 <table>
   <tr>
-    <td><img src="assets/screen1.png" alt="Network and wifi tools"></td>
-    <td><img src="assets/screen3.png" alt="Check wifi connection"></td>
-    <td><img src="assets/screen2.png" alt="Net utilities list"></td>
+    <td><img src="assets/screen1.png" alt="IP Tools - Wi-Fi connection details"></td>
+    <td><img src="assets/screen2.png" alt="Network tools list"></td>
+    <td><img src="assets/screen3.png" alt="LAN scanner"></td>
+    <td><img src="assets/screen4.png" alt="Wi-Fi analyzer"></td>
   </tr>
 </table>
 
